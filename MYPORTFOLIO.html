@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Portfolio</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
+    body { background: #f5f6fa; color: #333; line-height: 1.6; }
+    header { background: linear-gradient(135deg,#0077ff,#00c6ff); color: #fff; text-align: center; padding: 50px 20px; }
+    header img { width: 140px; height: 140px; border-radius: 50%; border: 4px solid white; margin-bottom: 15px; object-fit: cover; }
+    header h1 { font-size: 2.2rem; }
+    header p { font-size: 1.1rem; margin-top: 5px; }
+    .social-links { margin-top: 15px; }
+    .btn-linkedin { display: inline-block; margin-top: 10px; padding: 10px 20px; background: #0A66C2; color: white; text-decoration: none; border-radius: 8px; transition: background 0.3s ease; }
+    .btn-linkedin:hover { background: #004182; }
+    section { padding: 40px 20px; max-width: 900px; margin: auto; }
+    section h2 { font-size: 1.8rem; margin-bottom: 20px; color: #0077ff; border-bottom: 2px solid #0077ff; display: inline-block; padding-bottom: 5px; }
+    .project { background: white; padding: 20px; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); transition: transform 0.3s ease; margin-bottom: 20px; }
+    .project:hover { transform: translateY(-5px); }
+    .project h3 { margin-bottom: 10px; color: #333; }
+    .btn-link { display: inline-block; margin-top: 10px; padding: 10px 20px; background: #0077ff; color: white; text-decoration: none; border-radius: 8px; transition: background 0.3s ease; }
+    .btn-link:hover { background: #005bcc; }
+    
+    /* Dropdown styles */
+    .dropdown { margin: 20px 0; }
+    .dropdown-btn {
+      background: #0077ff;
+      color: white;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: background 0.3s ease;
+    }
+    .dropdown-btn:hover { background: #005bcc; }
+
+    .dropdown-content {
+      display: none;
+      margin-top: 15px;
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+
+      /* Grid layout for images */
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 15px;
+      justify-items: center;
+    }
+
+    .dropdown-content img {
+      width: 180px;
+      height: 180px;
+      border-radius: 10px;
+      object-fit: cover;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .dropdown-content img:hover {
+      transform: scale(1.05);
+    }
+
+    footer { text-align: center; padding: 20px; background: #111; color: #aaa; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="c:\Users\shahn\Downloads\pic-min.jpg" alt="Profile Picture">
+    <h1>Shahn Carmel Adrian Mucoy</h1>
+    <p>💻 IT Specialist | ⚡ Tech Enthusiast | 📚 Lifelong Learner</p>
+    
+    <div class="social-links">
+      <a href="https://www.linkedin.com/in/shahn-mucoy-6aa667374" target="_blank" class="btn-linkedin">LinkedIn</a>
+    </div>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      Hi! I'm <b>Shahn Carmel Adrian Mucoy</b>, an aspiring IT professional passionate about technology,
+      problem-solving, and continuous learning. I have experience in troubleshooting,
+      networking, hardware setup, and providing tech support.
+      My goal is to grow in the IT field while contributing to innovative solutions.
+    </p>
+  </section>
+
+  <section id="project">
+    <h2>Project</h2>
+    <div class="project">
+      <h3>Automatic Car Line Painting System</h3>
+      <p>Our Capstone project</p>
+      <a href="https://docs.google.com/document/d/1QNvgwQ1ow06k1z1w5P34dFrbqjMmtD68/edit?usp=sharing&ouid=110974781475687900841&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer" class="btn-link">View Project</a>
+    </div>
+  </section>
+
+  <!-- Dropdown for PC Building -->
+  <section id="pc-building">
+    <h2>PC Building</h2>
+    <div class="dropdown">
+      <button class="dropdown-btn" onclick="toggleDropdown()">Show PC Builds</button>
+      <div class="dropdown-content" id="pcDropdown">
+        <img src="c:\Users\shahn\Downloads\1.jfif" alt="PC Build 1">
+        <img src="c:\Users\shahn\Downloads\1983f832-664b-475b-986f-06b2711655e2.jfif" alt="PC Build 2">
+        <img src="c:\Users\shahn\Downloads\b996a048-aa81-4618-89de-87fa2b7e1dc8.jfif" alt="PC Build 3">
+        <img src="c:\Users\shahn\Downloads\f218dc9d-53c3-479d-80da-419079d4640e.jfif" alt="PC Build 4">
+        <img src="c:\Users\shahn\Downloads\8f7b643c-2fd7-4a67-8d23-67a4b8557ee8.jfif" alt="PC Build 5">
+        <img src="c:\Users\shahn\Downloads\98dbbab7-664d-41da-87be-f2c84cb5cc00.jfif" alt="PC Build 6">
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Shahn Carmel Adrian Mucoy. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    function toggleDropdown() {
+      const content = document.getElementById("pcDropdown");
+      content.style.display = (content.style.display === "block") ? "none" : "block";
+    }
+  </script>
+
+</body>
+</html>
